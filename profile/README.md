@@ -51,7 +51,7 @@ We aim to bridge theory and real-world applications by building systems that are
 ## 📫 Get Involved
 
 Feel free to explore our repositories and collaborate with us.
-- Email: w1356324347@gmail.com
+- Email: yuanchunhong5@gmail.com
 - GitHub: https://github.com/weyoung-open-lab
 
 
