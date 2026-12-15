@@ -6,6 +6,8 @@
 </h1>
 
 <p align="center">
+  <a href="#nivra">Nivra · 离线 AI</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#publications--已发表论文">Publications · 论文</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#standalone-projects--独立项目">Projects · 项目</a>
@@ -18,6 +20,22 @@
 We Young Open Lab studies intelligent systems and applied AI across robotics, esports analytics, quantitative finance, healthcare, and explainable machine learning.
 
 未泱开放实验室关注智能系统与应用人工智能。这里汇集实验室及合作团队的研究论文、独立项目和公开数据集。
+
+## [Nivra](https://github.com/weyoung-open-lab/Nivra)
+
+<a href="https://github.com/weyoung-open-lab/Nivra"><img align="left" src="https://raw.githubusercontent.com/weyoung-open-lab/Nivra/v1.1.0/assets/nivra.png" width="62" height="62" alt="Nivra"></a>
+
+**离线 AI 创作工作室 · Offline AI workspace**　 Windows 1.1 · macOS 1.0<br>
+Read documents, write code and generate images or short videos locally. Once the components are installed, you can work offline.
+
+Windows 版可按电脑配置选择 Qwen3.5 2B、4B 或 9B。实测中，4B 编程单题中位耗时最短，9B 通过的用例最多。三档在 AIME 2024 默认模式下均为 0 / 30。完整记录包含失败案例、样片和旧版 GPT-4o 的历史成绩。
+
+| Windows · CPU | 2B | 4B | 9B |
+| --- | ---: | ---: | ---: |
+| Python 用例通过数 · Cases passed | 9 / 44 | 34 / 44 | **43 / 44** |
+| 单题中位耗时 · Median time | 164.5 s | **42.8 s** | 110.7 s |
+
+**[完整评测 · Benchmarks](https://github.com/weyoung-open-lab/Nivra#benchmarks)**　·　[Windows](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.1.0)　·　[macOS](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.0.0)　·　[下载离线报告 · HTML](https://github.com/weyoung-open-lab/Nivra/releases/download/v1.1.0/Nivra-1.1.0-Benchmarks.html)
 
 ## Publications · 已发表论文
 
