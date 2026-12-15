@@ -28,14 +28,15 @@ We Young Open Lab studies intelligent systems and applied AI across robotics, es
 **离线 AI 创作工作室 · Offline AI workspace**　 Windows 1.1 · macOS 1.0<br>
 Read documents, write code and generate images or short videos locally. Once the components are installed, you can work offline.
 
-Windows 版可按电脑配置选择 Qwen3.5 2B、4B 或 9B。实测中，4B 编程单题中位耗时最短，9B 通过的用例最多。三档在 AIME 2024 默认模式下均为 0 / 30。完整记录包含失败案例、样片和旧版 GPT-4o 的历史成绩。
+Windows 版可按电脑配置选择 Qwen3.5 2B、4B 或 9B。实测中，4B 编程单题中位耗时最短，9B 通过的用例最多。三档在 AIME 2024 默认模式下均为 0 / 30。完整记录列出失败案例、样片及 GPT-4o、初代 Claude 3 Opus 和 Gemini 1.5 Pro 的历史参考，测试条件有差异。
 
-| Windows · CPU | 2B | 4B | 9B |
-| --- | ---: | ---: | ---: |
-| Python 用例通过数 · Cases passed | 9 / 44 | 34 / 44 | **43 / 44** |
-| 单题中位耗时 · Median time | 164.5 s | **42.8 s** | 110.7 s |
+| Windows · CPU / 参考 | 2B | 4B | 9B | GPT-4o · 2024-11-20 |
+| --- | ---: | ---: | ---: | --- |
+| Python 用例通过数 · Cases passed | 9 / 44 | 34 / 44 | **43 / 44** | 未跑同题 |
+| 单题中位耗时 · Median time | 164.5 s | **42.8 s** | 110.7 s | 无同机数据 |
+| AIME 2024 | 0 / 30 | 0 / 30 | 0 / 30 | [13.1%](https://openai.com/index/gpt-4-1/) |
 
-**[完整评测 · Benchmarks](https://github.com/weyoung-open-lab/Nivra#benchmarks)**　·　[Windows](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.1.0)　·　[macOS](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.0.0)　·　[下载离线报告 · HTML](https://github.com/weyoung-open-lab/Nivra/releases/download/v1.1.0/Nivra-1.1.0-Benchmarks.html)
+**[完整评测 · Benchmarks](https://github.com/weyoung-open-lab/Nivra#benchmarks)**　·　[Windows](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.1.0)　·　[macOS](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.0.0)　·　[下载离线报告 · HTML](https://github.com/weyoung-open-lab/Nivra/releases/download/v1.1.0/Nivra-1.1.0-GPT-4o-Report.html)
 
 ## Publications · 已发表论文
 
