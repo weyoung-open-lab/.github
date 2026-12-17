@@ -23,20 +23,19 @@ We Young Open Lab studies intelligent systems and applied AI across robotics, es
 
 ## [Nivra](https://github.com/weyoung-open-lab/Nivra)
 
-<a href="https://github.com/weyoung-open-lab/Nivra"><img align="left" src="https://raw.githubusercontent.com/weyoung-open-lab/Nivra/v1.1.0/assets/nivra.png" width="62" height="62" alt="Nivra"></a>
+<a href="https://github.com/weyoung-open-lab/Nivra"><img align="left" src="https://raw.githubusercontent.com/weyoung-open-lab/Nivra/model-v1.0.0/assets/nivra.png" width="52" height="52" alt="Nivra"></a>
 
-**离线 AI 创作工作室 · Offline AI workspace**　 Windows 1.1 · macOS 1.0<br>
-Read documents, write code and generate images or short videos locally. Once the components are installed, you can work offline.
+**免费开源的离线 AI 工作室 · Windows / macOS**<br>
+装好模型，断网也能读图、整理文档、写代码、生成图片和 5–10 秒短片。
 
-Windows 版可按电脑配置选择 Qwen3.5 2B、4B 或 9B。实测中，4B 编程单题中位耗时最短，9B 通过的用例最多。三档在 AIME 2024 默认模式下均为 0 / 30。完整记录列出失败案例、样片及 GPT-4o、初代 Claude 3 Opus 和 Gemini 1.5 Pro 的历史参考，测试条件有差异。
+| 评测 | Nivra 9B · 16 GB Mac | GPT-4o · 2024-11-20 |
+| --- | --- | --- |
+| HumanEval 编程 | 首答 88.4% → 复核 **95.1%** | [90.2%](https://github.com/openai/simple-evals/blob/652c89d0ca9df547706735883097e9537d40dc47/README.md#benchmark-results) |
+| AIME 2024 数学 | 原型长推理 **30.0%** | [13.1%](https://openai.com/index/gpt-4-1/) |
 
-| Windows · CPU / 参考 | 2B | 4B | 9B | GPT-4o · 2024-11-20 |
-| --- | ---: | ---: | ---: | --- |
-| Python 用例通过数 · Cases passed | 9 / 44 | 34 / 44 | **43 / 44** | 未跑同题 |
-| 单题中位耗时 · Median time | 164.5 s | **42.8 s** | 110.7 s | 无同机数据 |
-| AIME 2024 | 0 / 30 | 0 / 30 | 0 / 30 | [13.1%](https://openai.com/index/gpt-4-1/) |
+Mac 工程版复核时会运行代码。GPT-4o 为历史参考，测试条件不同。公开 Windows 版 9B 通过 **43/44** 个编程用例，AIME 默认模式为 0/30。
 
-**[完整评测 · Benchmarks](https://github.com/weyoung-open-lab/Nivra#benchmarks)**　·　[Windows](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.1.0)　·　[macOS](https://github.com/weyoung-open-lab/Nivra/releases/tag/v1.0.0)　·　[下载离线报告 · HTML](https://github.com/weyoung-open-lab/Nivra/releases/download/v1.1.0/Nivra-1.1.0-GPT-4o-Report.html)
+**[免费下载](https://github.com/weyoung-open-lab/Nivra/releases/tag/model-v1.0.0)**　·　[源代码](https://github.com/weyoung-open-lab/Nivra)　·　[完整评测](https://github.com/weyoung-open-lab/Nivra#benchmarks)　·　[图片与视频](https://github.com/weyoung-open-lab/Nivra#samples)
 
 ## Publications · 已发表论文
 
