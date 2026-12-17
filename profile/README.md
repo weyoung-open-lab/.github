@@ -8,6 +8,8 @@
 <p align="center">
   <a href="#nivra">Nivra · 离线 AI</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#axiom-agent">Axiom · 桌面智能体</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#publications--已发表论文">Publications · 论文</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#standalone-projects--独立项目">Projects · 项目</a>
@@ -36,6 +38,22 @@ We Young Open Lab studies intelligent systems and applied AI across robotics, es
 Mac 工程版复核时会运行代码。GPT-4o 为历史参考，测试条件不同。公开 Windows 版 9B 通过 **43/44** 个编程用例，AIME 默认模式为 0/30。
 
 **[免费下载](https://github.com/weyoung-open-lab/Nivra/releases/tag/model-v1.0.0)**　·　[源代码](https://github.com/weyoung-open-lab/Nivra)　·　[完整评测](https://github.com/weyoung-open-lab/Nivra#benchmarks)　·　[图片与视频](https://github.com/weyoung-open-lab/Nivra#samples)
+
+## [Axiom Agent](https://github.com/weyoung-open-lab/Axiom)
+
+<a href="https://github.com/weyoung-open-lab/Axiom"><img align="left" src="https://raw.githubusercontent.com/weyoung-open-lab/Axiom/main/assets/axiom.png" width="52" height="52" alt="Axiom Agent"></a>
+
+**桌面 AI 智能体 · Apple 芯片 Mac · macOS 13.5 及以上**<br>
+在项目文件夹里查找代码问题、核对论文图表、汇总文档，也能在本机生成图片和视频，用微信跟进任务。
+
+| 本地模型 | 工具调用评测（BFCL 子集） | 请求耗时中位数 | 文件任务 |
+| --- | ---: | ---: | ---: |
+| Qwen3.5 4B | 729/840 | **8.49 秒** | 50/50 |
+| Qwen3.5 9B | **735/840** | 14.58 秒 | 50/50 |
+
+评测在 16 GB 内存的 M4 Mac 上完成。安装包包含智能体运行时，模型需另行配置，可使用本地模型或连接云端服务。
+
+**[下载 Mac 版](https://github.com/weyoung-open-lab/Axiom/releases/latest)**　·　[中文指南](https://github.com/weyoung-open-lab/Axiom/blob/main/README.zh-CN.md)　·　[完整评测](https://github.com/weyoung-open-lab/Axiom/tree/main/benchmarks/2026-12-17)　·　[图片与视频](https://github.com/weyoung-open-lab/Axiom/tree/main/assets/studio)
 
 ## Publications · 已发表论文
 
