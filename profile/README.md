@@ -88,6 +88,9 @@ Mac 工程版复核时会运行代码。GPT-4o 为历史参考，测试条件不
 
 ## Standalone projects · 独立项目
 
+- **[Visperative（视择）](https://visperative-9f9047af.deed.page/)**<br>
+  Experience-driven gait adaptation for humanoid robots · 基于经验的人形机器人步态自适应 · [Paper (PDF)](https://visperative-9f9047af.deed.page/Visperative_Paper.pdf)
+
 - **[Integrated Risk Assessment for Wind Farms](https://github.com/weyoung-open-lab/Integrated-Risk-Assessment-Windfarm)**<br>
   Machine learning and SHAP for load-shedding and infrastructure risk analysis · 风电集群负荷损失与基础设施风险评估
 
